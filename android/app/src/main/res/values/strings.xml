@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SakugaEngine</string>
+    <string name="title_activity_main">SakugaEngine</string>
+    <string name="package_name">app.sakuga.engine</string>
+    <string name="custom_url_scheme">app.sakuga.engine</string>
+</resources>

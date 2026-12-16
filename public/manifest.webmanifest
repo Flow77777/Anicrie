@@ -1,0 +1,11 @@
+{
+  "name": "Sakuga Engine Studio",
+  "short_name": "Sakuga",
+  "description": "Pipeline de produção de anime com controle criativo humano.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111113",
+  "theme_color": "#111113",
+  "orientation": "any",
+  "icons": []
+}
