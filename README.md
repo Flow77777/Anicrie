@@ -39,7 +39,7 @@ Também é possível abrir o projeto nativo com `npm run android:open` e compila
 - Ativos: importar imagens pequenas para a biblioteca local.
 - Áudio: importar faixas pequenas, reproduzir e remover; arquivos permanecem no armazenamento local do navegador/dispositivo.
 - Backup: exportar o projeto e seus dados locais em JSON pela ação “Exportar relatório”.
-- APK: cada push nesta branch dispara o workflow gratuito do GitHub Actions. Baixe `app-debug.apk` na seção **Actions → Build Android APK → Artifacts** quando a execução terminar (retenção de 30 dias).
+- APK: cada push nesta branch dispara o workflow do GitHub Actions. Ao concluir, o `app-debug.apk` fica anexado à versão correspondente em **GitHub → Releases** e também como artifact temporário em **Actions → Build Android APK**.
 
 ## Limites importantes
 
