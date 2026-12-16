@@ -32,8 +32,17 @@ android/app/build/outputs/apk/debug/app-debug.apk
 
 Também é possível abrir o projeto nativo com `npm run android:open` e compilar pelo Android Studio. Para distribuir na Play Store, será necessário criar uma assinatura de release e configurar os metadados de publicação.
 
-## Escopo atual e integridade criativa
+## Funcionalidades locais desta versão
 
-Esta entrega é o protótipo funcional da interface e do fluxo de navegação, não um serviço de produção completo. Sync na nuvem, contas/permissões, criptografia ponta a ponta real, edição gráfica quadro a quadro, renderização de vídeo, áudio real e modelos de IA ainda exigem backend e implementação próprios; os indicadores atuais de sync são apenas demonstrativos. Nenhum serviço pago ou chave de API é usado.
+- Cortes: criar, arrastar entre etapas, editar responsável, prazo, prioridade, duração, plano e notas; estado salvo localmente.
+- Storyboard: adicionar quadros, desenhar sobre os painéis com toque/mouse, navegar e reproduzir uma prévia temporizada; quadros e traços são salvos localmente.
+- Ativos: importar imagens pequenas para a biblioteca local.
+- Áudio: importar faixas pequenas, reproduzir e remover; arquivos permanecem no armazenamento local do navegador/dispositivo.
+- Backup: exportar o projeto e seus dados locais em JSON pela ação “Exportar relatório”.
+- APK: cada push nesta branch dispara o workflow gratuito do GitHub Actions. Baixe `app-debug.apk` na seção **Actions → Build Android APK → Artifacts** quando a execução terminar (retenção de 30 dias).
 
-A proposta de IA é deliberadamente assistiva: sugestões (por exemplo, in-betweens e cores) sempre precisam de revisão humana. O pipeline prevê treinamento apenas com material licenciado ou de domínio público; não há botão de geração automática de episódios.
+## Limites importantes
+
+A edição de cortes, storyboard, importação de ativos/áudio e backup funcionam localmente. Isto ainda não é um serviço de produção multiusuário: sync entre pessoas, contas/permissões, criptografia ponta a ponta gerenciada, renderização/exportação de vídeo, mixagem multipista, marcação de lip-sync e modelos de IA ainda exigem implementação própria. Nenhum serviço pago ou chave de API é usado nesta versão.
+
+A proposta de IA é deliberadamente assistiva: sugestões (por exemplo, in-betweens e cores) sempre exigem revisão humana. Qualquer integração futura deve usar material licenciado ou de domínio público; não há botão de geração automática de episódios.
